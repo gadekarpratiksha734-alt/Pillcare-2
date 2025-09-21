@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PillCare App</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app-container">
+<h1>PillCare 💊</h1>
+
+<!-- === Pill Reminder === -->
+<div class="card">
+<h2>Set Pill Reminder</h2>
+<label>Medicine Name:</label>
+<input type="text" id="medicineName" placeholder="Enter medicine name"><br><br>
+<label>Time:</label>
+<input type="time" id="reminderTime">
+<label>Day:</label>
+<select id="daySelect">
+<option>Monday</option><option>Tuesday</option><option>Wednesday</option>
+<option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option>
+</select>
+<button class="btn-green" onclick="addReminder()">➕ Add Reminder</button>
+<ul id="reminderList"></ul>
+</div>
+
+<!-- === Health Monitoring === -->
+<div class="card">
+<h2>Health Monitoring</h2>
+<button class="btn-blue" onclick="measureHealth()">📟 Thumb Scan</button>
+<p id="healthResult">Press button to measure...</p>
+</div>
+
+<!-- === Missing Pills === -->
+<div class="card">
+<h2>Missing Pills</h2>
+<button class="btn-orange" onclick="addMissedPill()">➕ Mark as Missed</button>
+<ul id="missedList"></ul>
+</div>
+
+<!-- === Weekly Report Download === -->
+<div class="card" style="text-align:center">
+<button class="btn-orange" onclick="downloadWeeklyReport()">⬇️ Download Weekly Missed Pill Report</button>
+</div>
+
+<!-- === Motivation === -->
+<div class="card">
+<h2>Motivation 💡</h2>
+<p id="motivationText">Click the button for motivation!</p>
+<button class="btn-orange" onclick="showMotivation()">✨ Inspire Me</button>
+</div>
+
+<!-- === Share === -->
+<div class="card">
+<h2>Share With Doctor / Family</h2>
+<button class="btn-blue" onclick="shareWhatsApp()">📱 WhatsApp</button>
+<button class="btn-blue" onclick="shareEmail()">📧 Email</button>
+</div>
+</div>
+
+<!-- === Notification Banner === -->
+<div id="pillBanner" class="pill-banner" hidden>
+<div class="pill-banner-content">
+<span id="pillBannerText">Time to take your tablet!</span>
+<button id="pillTakenBtn" class="pill-btn btn-green">Taken ✅</button>
+<button id="pillMissedBtn" class="pill-btn btn-red">Missed ❌</button>
+</div>
+</div>
+
+<!-- === Missing-pill Alert Music === -->
+<audio id="missedMusic" src="missing_pill.mp3" preload="auto"></audio>
+
+<script src="app.js"></script>
+</body>
+</html>
+<
+<footer>
+<a href="privacy-policy.html" target="_blank">Privacy Policy</a>
+</footer>
